@@ -8,7 +8,7 @@ This repository provides a visual and technical breakdown of modern ransomware i
 
 \## 1. Anatomy of an Attack (User Impact)
 
-!\[Ransomware Impact Anatomy](./ransomware-impact-anatomy.png)
+![Ransomware Impact Anatomy](./ransomware-impact-scenario.png)
 
 
 
