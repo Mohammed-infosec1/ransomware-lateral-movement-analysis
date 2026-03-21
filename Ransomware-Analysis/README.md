@@ -28,7 +28,7 @@ This visual illustrates the final stage of a successful ransomware infection fro
 
 \## 2. Attack Flow vs. Defense Measures
 
-!\[Ransomware Attack Defense Mapping](./ransomware-attack-defense-mapping.png)
+![Ransomware Impact Anatomy](./ransomware-impact-scenario.png)
 
 
 
